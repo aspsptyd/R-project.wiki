@@ -1,1 +1,1 @@
-Learn R &copy 2024
+Learn R &copy; Copyright 2024. All right reserved
